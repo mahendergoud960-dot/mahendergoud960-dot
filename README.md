@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mahender Goud 👋
 
-<!--
-**mahendergoud960-dot/mahendergoud960-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | CSE Student
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about software development, problem-solving, and building useful applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Python, Data Structures & Algorithms
+- 💻 Interested in Software Engineering and Artificial Intelligence
+- 🤖 Building my own personal AI assistant (JARVIS)
+- 🎯 Working towards becoming a skilled Software Engineer
+- 📍 India
+
+### Technical Skills
+- Programming: Python
+- Tools: VS Code, Git, GitHub
+- Currently exploring: Web Development, AI and DSA
+
+### My Goals
+- Build real-world software projects
+- Improve problem-solving skills
+- Contribute to open-source projects
+- Prepare for software engineering internships
+
+### Connect with Me
+- GitHub: [My GitHub Profile](https://github.com/mahendergoud960-dot)
+
+⭐ Thanks for visiting my profile!
