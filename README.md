@@ -10,10 +10,18 @@ I'm a Computer Science Engineering student passionate about software development
 - 🎯 Working towards becoming a skilled Software Engineer
 - 📍 India
 
-### Technical Skills
-- Programming: Python
-- Tools: VS Code, Git, GitHub
-- Currently exploring: Web Development, AI and DSA
+## 🛠️ Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode" />
+</p>
+
+## 📚 Currently Learning
+- Python Programming
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Web Development
+- Artificial Intelligence
 
 ### My Goals
 - Build real-world software projects
